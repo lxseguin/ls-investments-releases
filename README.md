@@ -4,9 +4,9 @@ Simple bookkeeping for rental properties. Runs on your own computer; your books 
 
 ## Install on Windows
 
-### [⬇ Download LS Investments for Windows](https://github.com/lxseguin/ls-investments-releases/releases/download/v1.1.3/LSI-Investments-Setup-1.1.3-x64.exe)
+### [⬇ Download LS Investments for Windows](https://github.com/lxseguin/ls-investments-releases/releases/download/v1.1.4/LS-Investments-Setup-1.1.4-x64.exe)
 
-1. Click the download link above and wait for **LSI-Investments-Setup-1.1.3-x64.exe** to finish downloading.
+1. Click the download link above and wait for **LS-Investments-Setup-1.1.4-x64.exe** to finish downloading.
 2. Open the file. If Windows shows a blue box saying **"Windows protected your PC"**, click **More info**, then **Run anyway**. (This appears because the app is new, not because anything is wrong.)
 3. Click through the installer. When it finishes, open **LS Investments** from the desktop or the Start menu.
 
